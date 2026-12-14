@@ -56,6 +56,19 @@ The main objective is to investigate delivery delays, employee workload, waiting
 | Average time in system | 940.41 min |
 | Employee utilization | 100% |
 | Shipments experiencing waiting | 99% |
+## 📊 Project Visualizations
+
+### Waiting Time Analysis
+
+The chart illustrates how shipment waiting times accumulate throughout the simulation, highlighting the limitations of a single-server delivery system.
+
+![Waiting Time Analysis](waiting-time-analysis.png)
+
+### Statistical Distribution Analysis
+
+The comparison between observed and expected frequencies demonstrates why the geometric distribution was rejected and an empirical distribution was selected.
+
+![Distribution Fit Analysis](distribution-fit-analysis.png)
 
 ## 💡 Key Findings
 
